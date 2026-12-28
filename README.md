@@ -1,4 +1,8 @@
-## Hi there 👋
+Ellemakil 🧙‍♂️
+Hi, welcome to my GitHub.
+
+This profile is mostly a personal playground and a place to keep things organized.
+Most repositories here are personal experiments or practice projects.
 
 <!--
 **Ellemakil/Ellemakil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
